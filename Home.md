@@ -8,11 +8,13 @@ web-bungeecord-manager is published as an npm module so you can simply install i
 - A simple unique [password connection](https://github.com/ekazukii/wbm-password-module), if you have the secret password you have access to all the website that's perfect for little servers with few administrators.
 - An [account](https://github.com/ekazukii/wbm-user-module) system which allows you to configure the permission of the users (can he have access to console/player moderation etc...) but this is more difficult to set up because it needs to have a MySQL server.
 
+You have after to install the bungeecord plugin [WS_Controller](https://github.com/ekazukii/WS_Controller) on your bungeecord plugin directory.
+
 ## Configuration 
 
 The configuration is passed to wbm when you require it `require('web-bungeecord-manager')({option1: option1, opt2: opt2})`. here's a list of required options:
 - *app* -> it's the express instance used to handle HTTP connection
-- *wskey* -> it's the secret key used for the connection between nodejs and bungeecord plugin choose a strong one
+- *wskey* -> it's the secret key used for the connection between nodejs and bungeecord plugin choose a strong one. You will need to provide it to the config file of the bungeecord plugin
 - *bungee_dir* -> it's the directory of the bungeecord file you need to include the last slash like this `C:/mcserver/bungeecord/`
 - *bungee_filename* -> it's the name of the bungeecord file probably `BungeeCord.jar`
 - *servers_json* -> it's the localisation of the servers.json file, example `C:/mcserver/servers.json`, used for the server listing
