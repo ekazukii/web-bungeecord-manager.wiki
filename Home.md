@@ -19,7 +19,7 @@ The configuration is passed to wbm when you require it `require('web-bungeecord-
 
 here is the optional config:
 - *blacklistedCards* -> it's a list of disabled cards default is `["WhitelistCard", "PermsCard", "ModerationCard"]`, because they need more configuration
-- *dbHost* -> it's the MySQL host only needed when the whitelist is activated
+- *dbHost* -> it's the MySQL host if you want to activate the whitelist you should read the [wiki page](https://github.com/ekazukii/web-bungeecord-manager/wiki/Set-up-the-whitelist)
 - *dbUser* -> it's the MySQL username that will be used by wbm
 - *dbPassword* -> it's the MySQL password
 - *dbPort* -> it's the MySQL port
