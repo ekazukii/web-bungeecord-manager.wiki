@@ -25,7 +25,6 @@ here is the optional config:
 - *dbPassword* -> it's the MySQL password
 - *dbPort* -> it's the MySQL port
 - *dbSocketpath* -> it's the MySQL socket path you can use "NONE" when the default MySQL SocketPath is working default is `NONE`
-- *customGroups* -> Check [this wiki page](https://github.com/ekazukii/web-bungeecord-manager/wiki/Custom-groups)
 - *lang* -> Language used on the website currently we support "fr" and "en" default `en`
 
 ## servers.json
