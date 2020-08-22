@@ -16,10 +16,9 @@ The configuration is passed to wbm when you require it `require('web-bungeecord-
 - *bungee_dir* -> it's the directory of the bungeecord file you need to include the last slash like this `C:/mcserver/bungeecord/`
 - *bungee_filename* -> it's the name of the bungeecord file probably `BungeeCord.jar`
 - *servers_json* -> it's the localisation of the servers.json file, example `C:/mcserver/servers.json`, used for the server listing
-- *whitelist* -> should we enable the bungeecord whitelist true/false
 
 here is the optional config:
-- *blacklistedCards* -> it's a list of disabled cards default is `["WhitelistCard", "PermsCard"]`
+- *blacklistedCards* -> it's a list of disabled cards default is `["WhitelistCard", "PermsCard", "ModerationCard"]`, because they need more configuration
 - *dbHost* -> it's the MySQL host only needed when the whitelist is activated
 - *dbUser* -> it's the MySQL username that will be used by wbm
 - *dbPassword* -> it's the MySQL password
